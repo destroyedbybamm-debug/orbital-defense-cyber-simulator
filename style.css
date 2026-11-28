@@ -1,0 +1,235 @@
+/* =================================
+   ORBITAL DEFENSE
+   Space Mission Interface
+================================= */
+
+:root {
+    --background: #050b14;
+    --panel: #0c1725;
+    --panel-light: #111f30;
+    --border: #203247;
+    --blue: #65bfff;
+    --cyan: #65d5e8;
+    --text: #e6edf5;
+    --muted: #8496aa;
+    --green: #59d6b0;
+    --amber: #f0b45d;
+    --red: #ed7777;
+}
+
+/* Main application */
+
+.stApp {
+    background:
+        radial-gradient(
+            ellipse at 50% -20%,
+            #142b43 0%,
+            #081321 42%,
+            var(--background) 78%
+        );
+    color: var(--text);
+}
+
+.stAppHeader {
+    background: rgba(5, 11, 20, 0.85);
+}
+
+.block-container {
+    max-width: 1500px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* Typography */
+
+h1, h2, h3 {
+    color: var(--text) !important;
+    letter-spacing: 0.02em;
+}
+
+p, label, span {
+    color: inherit;
+}
+
+.stCaption {
+    color: var(--muted) !important;
+}
+
+/* Dividers */
+
+hr {
+    border-color: var(--border) !important;
+    opacity: 0.8;
+}
+
+/* Metric panels */
+
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        145deg,
+        #122338,
+        #0b1624
+    );
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 18px 20px;
+    min-height: 115px;
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--muted) !important;
+    font-size: 0.78rem !important;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--blue) !important;
+    font-weight: 650;
+}
+
+[data-testid="stMetricDelta"] {
+    font-size: 0.8rem;
+}
+
+/* Select boxes */
+
+[data-testid="stSelectbox"] label {
+    color: var(--muted) !important;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+}
+
+[data-baseweb="select"] > div {
+    background-color: var(--panel-light);
+    border-color: var(--border);
+    color: var(--text);
+}
+
+/* Information panels */
+
+[data-testid="stAlert"] {
+    background-color: #102238;
+    border: 1px solid #24415d;
+    border-radius: 7px;
+}
+
+/* Data tables */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Charts */
+
+[data-testid="stVegaLiteChart"] {
+    background: rgba(12, 23, 37, 0.75);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px;
+}
+
+/* Buttons */
+
+.stButton > button {
+    background: #173653;
+    color: var(--text);
+    border: 1px solid #315777;
+    border-radius: 5px;
+}
+
+.stButton > button:hover {
+    background: #20496d;
+    border-color: var(--blue);
+    color: white;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background: #081321;
+    border-right: 1px solid var(--border);
+}
+
+/* Small technical labels */
+
+.mission-label {
+    color: var(--cyan);
+    font-size: 0.72rem;
+    font-weight: 650;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.mission-muted {
+    color: var(--muted);
+    font-size: 0.82rem;
+}
+
+/* Responsive spacing */
+
+@media (max-width: 768px) {
+    .block-container {
+        padding-top: 1rem;
+    }
+
+    [data-testid="stMetric"] {
+        padding: 12px;
+    }
+}
+/* =================================
+   ORBITAL DEFENSE - TECHNICAL UI
+================================= */
+
+h1, h2, h3, h4 {
+    font-family: "Arial", sans-serif;
+    letter-spacing: 0.08em;
+}
+
+h2, h3 {
+    text-transform: uppercase;
+}
+
+h3 {
+    border-bottom: 1px solid rgba(101, 191, 255, 0.22);
+    padding-bottom: 10px;
+}
+
+h4 {
+    color: #65bfff !important;
+    letter-spacing: 0.12em;
+    font-size: 0.85rem !important;
+}
+
+.stCaption {
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    font-size: 0.68rem !important;
+}
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: linear-gradient(
+        145deg,
+        rgba(17, 31, 48, 0.88),
+        rgba(7, 17, 29, 0.95)
+    );
+    border: 1px solid #203b53;
+    border-radius: 7px;
+}
+
+[data-testid="stMetric"] {
+    border-top: 2px solid rgba(101, 191, 255, 0.55);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.025);
+}
+
+hr {
+    border-color: rgba(101, 191, 255, 0.22) !important;
+}
+
+code {
+    color: #80d8ed !important;
+    background: rgba(22, 47, 69, 0.65) !important;
+}
